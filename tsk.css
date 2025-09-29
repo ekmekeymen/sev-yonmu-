@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(255, 255, 255);
+     font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* min-height mobil klavye açıldığında işe yarar */
+  margin: 0;
+  padding: 10px; /* kenardan boşluk bırak mobilde */
+  box-sizing: border-box;
+}
+
+.yeppie{
+   position: static;
+}
+
+.gif_container img{
+     max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+    position: sticky;
+}
